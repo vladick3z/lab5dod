@@ -1,0 +1,11 @@
+C:\унік 3\Крос-платформне програмування\lab5dod\lab5dod\obj\Debug\lab5dod.csproj.AssemblyReference.cache
+C:\унік 3\Крос-платформне програмування\lab5dod\lab5dod\obj\Debug\lab5dod.Form1.resources
+C:\унік 3\Крос-платформне програмування\lab5dod\lab5dod\obj\Debug\lab5dod.Properties.Resources.resources
+C:\унік 3\Крос-платформне програмування\lab5dod\lab5dod\obj\Debug\lab5dod.csproj.GenerateResource.cache
+C:\унік 3\Крос-платформне програмування\lab5dod\lab5dod\obj\Debug\lab5dod.csproj.CoreCompileInputs.cache
+C:\унік 3\Крос-платформне програмування\lab5dod\lab5dod\bin\Debug\lab5dod.exe.config
+C:\унік 3\Крос-платформне програмування\lab5dod\lab5dod\bin\Debug\lab5dod.exe
+C:\унік 3\Крос-платформне програмування\lab5dod\lab5dod\bin\Debug\lab5dod.pdb
+C:\унік 3\Крос-платформне програмування\lab5dod\lab5dod\obj\Debug\lab5dod.exe
+C:\унік 3\Крос-платформне програмування\lab5dod\lab5dod\obj\Debug\lab5dod.pdb
+C:\унік 3\Крос-платформне програмування\lab5dod\lab5dod\obj\Debug\lab5dod.exe.config
